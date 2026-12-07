@@ -1,0 +1,3392 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+		<title>Электромонтажные работы в Донецке и Макеевке — WordMaster</title>
+		<meta
+			name="description"
+			content="Электромонтаж под ключ: кабельные линии, сборка щитов, заземление, УЗИП и подключение резервного питания. Замер и расчёт бесплатно, смета фиксируется до начала работ. Донецк, Макеевка и пригород до 30 км."
+		/>
+		<meta name="robots" content="index, follow, max-image-preview:large" />
+		<meta name="theme-color" content="#FFFDF9" />
+
+		<!-- ЧПУ: файл отдаётся по адресу /uslugi/elektromontazhnye-raboty/
+     (rewrite или symlink на service.html). Замените домен, если он другой. -->
+		<link rel="canonical" href="https://wordmaster.ru/uslugi/elektromontazhnye-raboty/" />
+
+		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="ru_RU" />
+		<meta property="og:site_name" content="WordMaster" />
+		<meta property="og:title" content="Электромонтажные работы в Донецке и Макеевке" />
+		<meta
+			property="og:description"
+			content="Кабельные линии, щиты, заземление, УЗИП и резервное питание. Замер и расчёт бесплатно, смета фиксируется до работ."
+		/>
+		<meta property="og:url" content="https://wordmaster.ru/uslugi/elektromontazhnye-raboty/" />
+		<meta
+			property="og:image"
+			content="https://wordmaster.ru/img/service/elektromontazh/hero-shchit.jpg"
+		/>
+
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='8' fill='%23FFFDF9' stroke='%232F6F5E' stroke-width='2'/%3E%3Cpath d='M18 5 9 18h5l-1 9 9-13h-5z' fill='%232F6F5E'/%3E%3C/svg%3E"
+		/>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<!-- Порядок как на index.html: базовые токены шапки → база сайта → формы → страница услуги -->
+		<link rel="stylesheet" href="css/header.css" />
+		<link rel="stylesheet" href="css/service.css" />
+		<link rel="stylesheet" href="css/footer.css" />
+		<link rel="stylesheet" href="css/forms.css" />
+
+		<script>
+			document.documentElement.classList.add('svc-js')
+		</script>
+
+		<script src="js/header.js" defer></script>
+		<script src="js/footer.js" defer></script>
+		<script src="js/forms.js" defer></script>
+		<script src="js/service.js" defer></script>
+
+		<!--
+  ИЗОБРАЖЕНИЯ (положить в img/service/elektromontazh/):
+    hero-shchit.jpg        1200×900   собранный вводно-распределительный щит
+    opisanie-montazh.jpg   1000×750   прокладка кабельной трассы / монтажная коробка
+    stoimost-zamer.jpg     1000×750   замер напряжения анализатором под нагрузкой
+  Пока файлов нет, вместо фото показывается векторная схема того же содержания —
+  страница остаётся законченной и лёгкой. Достаточно положить JPG с теми же именами.
+-->
+	</head>
+
+	<body id="top" class="svc-page">
+		<a class="skiplink" href="#opisanie">Перейти к содержимому</a>
+
+		<!-- ============================== ШАПКА (без изменений) ============================== -->
+		<header
+			class="hdr"
+			id="hdr"
+			data-stuck="false"
+			data-sticky="on"
+			data-collapse="on"
+			data-topbar="on"
+			data-email="on"
+			data-cta="on"
+		>
+			<div class="hdr__top" id="hdrTop">
+				<div class="wrap hdr__top-in">
+					<p class="ut ut--geo">
+						<svg
+							class="ut__i"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="1.7"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							aria-hidden="true"
+						>
+							<path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z" />
+							<circle cx="12" cy="10" r="2.6" />
+						</svg>
+						<span class="ut__label">Работаем</span>
+						<span class="ut__val">Донецк — Макеевка</span>
+					</p>
+
+					<p class="ut ut--time">
+						<svg
+							class="ut__i"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="1.7"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							aria-hidden="true"
+						>
+							<circle cx="12" cy="12" r="8.5" />
+							<path d="M12 7.4V12l3.2 2" />
+						</svg>
+						<span class="ut__label">Приём заявок</span>
+						<span class="ut__val mono">
+							<span class="wide-only">Пн–Вс</span>
+							9:00–21:00
+						</span>
+						<span class="badge" id="statusBadge" data-state="open">
+							<i class="badge__dot" aria-hidden="true"></i>
+							<span class="badge__full" id="statusFull">Сейчас открыто</span>
+							<span class="badge__short" id="statusShort">Открыто</span>
+						</span>
+					</p>
+
+					<div class="ut ut--links">
+						<span class="cwrap">
+							<a class="clink" href="tel:+79491203890">
+								<svg
+									class="clink__i"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.7"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<path
+										d="M6.4 3.5h3.1l1.5 4-2 1.4a11.2 11.2 0 0 0 5.1 5.1l1.4-2 4 1.5v3.1a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.4 5.7a2 2 0 0 1 2-2.2z"
+									/>
+								</svg>
+								<span class="mono">+7 (949) 120-38-90</span>
+							</a>
+							<button
+								class="copy"
+								type="button"
+								data-copy="+79491203890"
+								data-copy-label="Номер"
+								aria-label="Скопировать номер телефона"
+								title="Скопировать номер"
+								data-done="0"
+							>
+								<svg
+									class="copy__i"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.7"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<rect x="9" y="9" width="11" height="11" rx="2.6" />
+									<path d="M15 5.6H6.6A2.6 2.6 0 0 0 4 8.2v8.4" />
+								</svg>
+								<svg
+									class="copy__ok"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2.1"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<path d="m5 12.6 4.6 4.6L19 7.4" />
+								</svg>
+							</button>
+						</span>
+						<span class="cwrap cwrap--mail">
+							<a class="clink" href="mailto:zakaz@wordmaster.ru">
+								<svg
+									class="clink__i"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.7"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<rect x="3" y="5" width="18" height="14" rx="2.6" />
+									<path d="m4.2 7.6 7.8 5.4 7.8-5.4" />
+								</svg>
+								<span>zakaz@wordmaster.ru</span>
+							</a>
+							<button
+								class="copy"
+								type="button"
+								data-copy="zakaz@wordmaster.ru"
+								data-copy-label="Почта"
+								aria-label="Скопировать адрес почты"
+								title="Скопировать почту"
+								data-done="0"
+							>
+								<svg
+									class="copy__i"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.7"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<rect x="9" y="9" width="11" height="11" rx="2.6" />
+									<path d="M15 5.6H6.6A2.6 2.6 0 0 0 4 8.2v8.4" />
+								</svg>
+								<svg
+									class="copy__ok"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2.1"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<path d="m5 12.6 4.6 4.6L19 7.4" />
+								</svg>
+							</button>
+						</span>
+					</div>
+				</div>
+			</div>
+
+			<div class="hdr__main">
+				<div class="wrap hdr__main-in">
+					<a class="brand" href="index.html" aria-label="WordMaster — в начало страницы">
+						<span class="brand__mark" aria-hidden="true">
+							<svg viewBox="0 0 44 44">
+								<rect class="bm__plate" x="2.5" y="2.5" width="39" height="39" rx="11" />
+								<path class="bm__bolt" d="M25.4 8 13 25.4h6.6L18.2 37l13.2-18.6h-7.2z" />
+								<circle class="bm__l" cx="12" cy="37.5" r="1.7" />
+								<circle class="bm__n" cx="17" cy="37.5" r="1.7" />
+								<circle class="bm__pe" cx="22" cy="37.5" r="1.7" />
+							</svg>
+						</span>
+						<span class="brand__txt">
+							<span class="brand__name">
+								Word
+								<em>Master</em>
+							</span>
+							<span class="brand__desc">Электросети и электромонтажные работы</span>
+						</span>
+					</a>
+
+					<nav class="nav" id="nav" aria-label="Разделы сайта">
+						<a class="nav__a" href="service.html">Услуги</a>
+						<a class="nav__a" href="catalog.html">Каталог</a>
+						<a class="nav__a" href="calculator.html">Калькулятор</a>
+						<a class="nav__a" href="stages.html">Этапы работ</a>
+						<a class="nav__a" href="reviews.html">Отзывы</a>
+						<a class="nav__a" href="contacts.html">Контакты</a>
+					</nav>
+
+					<div class="acts">
+						<a
+							class="ibtn ibtn--tel"
+							href="tel:+79491203890"
+							aria-label="Позвонить: +7 949 120-38-90"
+							title="+7 (949) 120-38-90"
+						>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.75"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path
+									d="M6.4 3.5h3.1l1.5 4-2 1.4a11.2 11.2 0 0 0 5.1 5.1l1.4-2 4 1.5v3.1a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.4 5.7a2 2 0 0 1 2-2.2z"
+								/>
+							</svg>
+						</a>
+						<a
+							class="ibtn ibtn--mail"
+							href="mailto:zakaz@wordmaster.ru"
+							aria-label="Написать письмо: zakaz@wordmaster.ru"
+							title="zakaz@wordmaster.ru"
+						>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.75"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<rect x="3" y="5" width="18" height="14" rx="2.6" />
+								<path d="m4.2 7.6 7.8 5.4 7.8-5.4" />
+							</svg>
+						</a>
+						<a class="cta" id="ctaBtn" href="tel:+79491203890" data-form="engineer">
+							<span>Вызвать инженера</span>
+							<svg
+								class="cta__ar"
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="M5 12h13" />
+								<path d="m12.6 6 6 6-6 6" />
+							</svg>
+						</a>
+						<button
+							class="burger"
+							id="burger"
+							type="button"
+							aria-expanded="false"
+							aria-controls="drawer"
+							aria-label="Открыть меню и контакты"
+						>
+							<span></span>
+							<span></span>
+							<span></span>
+						</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="hdr__bus" aria-hidden="true"></div>
+		</header>
+
+		<div class="hdr-spacer" id="hdrSpacer" aria-hidden="true"></div>
+
+		<!-- ============================== МОБИЛЬНОЕ МЕНЮ ============================== -->
+		<div
+			class="drawer"
+			id="drawer"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="drawerTitle"
+			aria-hidden="true"
+		>
+			<div class="drawer__scrim" data-drawer-close></div>
+			<div class="drawer__panel">
+				<div class="drawer__head">
+					<p class="drawer__eyebrow">WordMaster · Донецк — Макеевка</p>
+					<h2 class="drawer__title" id="drawerTitle">Меню и контакты</h2>
+					<button class="drawer__x" type="button" data-drawer-close aria-label="Закрыть меню">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							aria-hidden="true"
+						>
+							<path d="M6.5 6.5l11 11M17.5 6.5l-11 11" />
+						</svg>
+					</button>
+				</div>
+
+				<div class="drawer__body">
+					<a class="drawer__cta" href="tel:+79491203890" data-form="engineer" data-drawer-close>
+						<span>Вызвать инженера</span>
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							aria-hidden="true"
+						>
+							<path d="M5 12h13" />
+							<path d="m12.6 6 6 6-6 6" />
+						</svg>
+					</a>
+					<a
+						class="drawer__cta drawer__cta--alt"
+						href="tel:+79491203890"
+						data-form="consult"
+						data-drawer-close
+					>
+						<span>Получить консультацию</span>
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							aria-hidden="true"
+						>
+							<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+						</svg>
+					</a>
+
+					<div class="dcard">
+						<p class="dcard__l">Телефон инженера</p>
+						<div class="dcard__row">
+							<a class="dcard__v mono" href="tel:+79491203890">+7 (949) 120-38-90</a>
+							<button
+								class="copy copy--lg"
+								type="button"
+								data-copy="+79491203890"
+								data-copy-label="Номер"
+								aria-label="Скопировать номер телефона"
+								data-done="0"
+							>
+								<svg
+									class="copy__i"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.7"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<rect x="9" y="9" width="11" height="11" rx="2.6" />
+									<path d="M15 5.6H6.6A2.6 2.6 0 0 0 4 8.2v8.4" />
+								</svg>
+								<svg
+									class="copy__ok"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2.1"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<path d="m5 12.6 4.6 4.6L19 7.4" />
+								</svg>
+							</button>
+						</div>
+						<p class="dcard__note">Звонок бесплатный · отвечаем в рабочее время</p>
+					</div>
+
+					<div class="dcard">
+						<p class="dcard__l">Электронная почта</p>
+						<div class="dcard__row">
+							<a class="dcard__v dcard__v--sm" href="mailto:zakaz@wordmaster.ru">
+								zakaz@wordmaster.ru
+							</a>
+							<button
+								class="copy copy--lg"
+								type="button"
+								data-copy="zakaz@wordmaster.ru"
+								data-copy-label="Почта"
+								aria-label="Скопировать адрес почты"
+								data-done="0"
+							>
+								<svg
+									class="copy__i"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.7"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<rect x="9" y="9" width="11" height="11" rx="2.6" />
+									<path d="M15 5.6H6.6A2.6 2.6 0 0 0 4 8.2v8.4" />
+								</svg>
+								<svg
+									class="copy__ok"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2.1"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<path d="m5 12.6 4.6 4.6L19 7.4" />
+								</svg>
+							</button>
+						</div>
+						<p class="dcard__note">Для проектов, смет и однолинейных схем</p>
+					</div>
+
+					<div class="dfacts">
+						<p class="dfacts__row">
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.7"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<circle cx="12" cy="12" r="8.5" />
+								<path d="M12 7.4V12l3.2 2" />
+							</svg>
+							<span>
+								<b class="mono">Пн–Вс 9:00–21:00</b>
+								<i id="drawerStatus">Сейчас открыто</i>
+							</span>
+						</p>
+						<p class="dfacts__row">
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.7"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z" />
+								<circle cx="12" cy="10" r="2.6" />
+							</svg>
+							<span>
+								<b>Донецк — Макеевка</b>
+								<i>Выезд инженера и замер — бесплатно</i>
+							</span>
+						</p>
+					</div>
+
+					<nav class="dnav" aria-label="Разделы сайта (мобильное меню)">
+						<a class="dnav__a" href="service.html" data-drawer-close>
+							<span>Услуги</span>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="m9.5 6 6 6-6 6" />
+							</svg>
+						</a>
+						<a class="dnav__a" href="catalog.html">
+							<span>Каталог оборудования</span>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="m9.5 6 6 6-6 6" />
+							</svg>
+						</a>
+						<a class="dnav__a" href="calculator.html" data-drawer-close>
+							<span>Калькулятор мощности</span>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="m9.5 6 6 6-6 6" />
+							</svg>
+						</a>
+						<a class="dnav__a" href="stages.html" data-drawer-close>
+							<span>Этапы работ</span>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="m9.5 6 6 6-6 6" />
+							</svg>
+						</a>
+						<a class="dnav__a" href="reviews.html" data-drawer-close>
+							<span>Отзывы</span>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="m9.5 6 6 6-6 6" />
+							</svg>
+						</a>
+						<a class="dnav__a" href="contacts.html" data-drawer-close>
+							<span>Контакты</span>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="m9.5 6 6 6-6 6" />
+							</svg>
+						</a>
+					</nav>
+
+					<div class="dmsg">
+						<a
+							class="dmsg__a dmsg__a--tg"
+							href="https://t.me/wordmaster_dn"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.7"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="M21 4.5 3.4 11.2l5.5 2.1L21 4.5z" />
+								<path d="m8.9 13.3.9 5 3-3.6" />
+								<path d="M21 4.5 11.8 14.7" />
+							</svg>
+							<span>Telegram</span>
+						</a>
+						<a
+							class="dmsg__a dmsg__a--wa"
+							href="https://wa.me/79491203890"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.7"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path
+									d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 20.5 11.6z"
+								/>
+								<path
+									d="M9 9.4c0 3 2.6 5.6 5.6 5.6.6 0 1-.5 1-1l-1.6-.8-.9.9a5.6 5.6 0 0 1-2.6-2.6l.9-.9L10.6 9c-.6 0-1.6.1-1.6.4z"
+								/>
+							</svg>
+							<span>WhatsApp</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<main id="main">
+			<!-- ============================== 1. ПЕРВЫЙ ЭКРАН ============================== -->
+			<section class="svc-hero" aria-labelledby="svcTitle">
+				<div class="svc-hero__bg" aria-hidden="true">
+					<i></i>
+					<i></i>
+				</div>
+
+				<div class="wrap svc-hero__grid">
+					<div class="svc-hero__text">
+						<nav class="svc-crumbs" aria-label="Хлебные крошки">
+							<a href="index.html">Главная</a>
+							<span aria-hidden="true">/</span>
+							<a href="index.html#uslugi">Услуги</a>
+							<span aria-hidden="true">/</span>
+							<span aria-current="page">Электромонтажные работы</span>
+						</nav>
+
+						<p class="svc-eyebrow">Услуга · электромонтаж</p>
+
+						<h1 class="svc-h1" id="svcTitle">
+							Электромонтажные работы
+							<em>в Донецке и Макеевке</em>
+						</h1>
+
+						<p class="svc-lead">
+							Делаем электрику в квартирах, частных домах и на коммерческих объектах: считаем
+							нагрузки, прокладываем кабельные линии, собираем и подключаем щит, устраиваем
+							заземление и защиту от импульсных перенапряжений, отдельно выводим резервную группу
+							под инвертор. Работаем по ПУЭ-7, смету фиксируем до начала работ.
+						</p>
+
+						<div class="svc-hero__cta">
+							<a class="svc-btn svc-btn--primary" href="tel:+79491203890" data-form="consult">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<path d="M12 20h9" />
+									<path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z" />
+								</svg>
+								<span>Оставить заявку</span>
+							</a>
+							<a class="svc-btn svc-btn--ghost" href="tel:+79491203890">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<path
+										d="M6.4 3.5h3.1l1.5 4-2 1.4a11.2 11.2 0 0 0 5.1 5.1l1.4-2 4 1.5v3.1a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.4 5.7a2 2 0 0 1 2-2.2z"
+									/>
+								</svg>
+								<span>Позвонить</span>
+								<b class="mono">+7 (949) 120-38-90</b>
+							</a>
+						</div>
+
+						<ul class="svc-hero__facts">
+							<li>
+								<b>0 ₽</b>
+								<span>выезд, замер и расчёт</span>
+							</li>
+							<li>
+								<b>3 года</b>
+								<span>гарантия на электромонтаж</span>
+							</li>
+							<li>
+								<b>СРО</b>
+								<span>IV группа до 1000 В</span>
+							</li>
+							<li>
+								<b>30 км</b>
+								<span>пригород без наценки</span>
+							</li>
+						</ul>
+					</div>
+
+					<figure class="svc-media svc-media--hero">
+						<div class="svc-media__frame">
+							<svg
+								class="svc-media__vec"
+								viewBox="0 0 800 600"
+								role="img"
+								aria-label="Собранный вводно-распределительный щит: вводной автомат, УЗИП, группы автоматов, шины N и PE, маркированные кабельные вводы."
+							>
+								<defs>
+									<linearGradient id="sv1bg" x1="0" y1="0" x2=".3" y2="1">
+										<stop offset="0" stop-color="#FFFCF6" />
+										<stop offset="1" stop-color="#EFE6D6" />
+									</linearGradient>
+									<linearGradient id="sv1box" x1="0" y1="0" x2=".3" y2="1">
+										<stop offset="0" stop-color="#FFFFFF" />
+										<stop offset="1" stop-color="#E6DCCB" />
+									</linearGradient>
+									<linearGradient id="sv1plate" x1="0" y1="0" x2=".2" y2="1">
+										<stop offset="0" stop-color="#F3EBDE" />
+										<stop offset="1" stop-color="#DED2BD" />
+									</linearGradient>
+								</defs>
+								<rect width="800" height="600" fill="url(#sv1bg)" />
+								<ellipse cx="400" cy="552" rx="250" ry="16" fill="#6B5A3E" opacity=".1" />
+
+								<rect
+									x="158"
+									y="58"
+									width="484"
+									height="480"
+									rx="16"
+									fill="url(#sv1box)"
+									stroke="#C6B9A5"
+									stroke-width="2"
+								/>
+								<rect
+									x="180"
+									y="80"
+									width="440"
+									height="436"
+									rx="8"
+									fill="url(#sv1plate)"
+									stroke="#C0B39E"
+								/>
+								<g fill="#B0A38E">
+									<circle cx="170" cy="70" r="4" />
+									<circle cx="630" cy="70" r="4" />
+									<circle cx="170" cy="526" r="4" />
+									<circle cx="630" cy="526" r="4" />
+								</g>
+
+								<g>
+									<rect x="286" y="44" width="26" height="20" rx="5" fill="#B7AB97" />
+									<rect x="386" y="44" width="26" height="20" rx="5" fill="#B7AB97" />
+									<rect x="486" y="44" width="26" height="20" rx="5" fill="#B7AB97" />
+								</g>
+								<path d="M299 64v56M399 64v56M499 64v56" stroke="#9C3B2E" stroke-width="3" />
+								<path d="M311 64v70M411 64v70M511 64v70" stroke="#35618C" stroke-width="3" />
+
+								<rect
+									x="200"
+									y="132"
+									width="400"
+									height="11"
+									rx="3"
+									fill="#CFC3B0"
+									stroke="#B0A38E"
+								/>
+								<g>
+									<rect
+										x="206"
+										y="146"
+										width="76"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="222" y="164" width="44" height="26" rx="4" fill="#9C3B2E" />
+									<text
+										x="244"
+										y="208"
+										font-family="'JetBrains Mono',monospace"
+										font-size="11"
+										font-weight="700"
+										fill="#6E675D"
+										text-anchor="middle"
+									>
+										ВВОД
+									</text>
+									<rect
+										x="296"
+										y="146"
+										width="104"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="312" y="164" width="20" height="26" rx="3" fill="#C08A2A" />
+									<rect x="338" y="164" width="20" height="26" rx="3" fill="#C08A2A" />
+									<rect x="364" y="164" width="20" height="26" rx="3" fill="#C08A2A" />
+									<text
+										x="348"
+										y="208"
+										font-family="'JetBrains Mono',monospace"
+										font-size="11"
+										font-weight="700"
+										fill="#6E675D"
+										text-anchor="middle"
+									>
+										УЗИП T2
+									</text>
+									<rect
+										x="414"
+										y="146"
+										width="88"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="430" y="164" width="24" height="26" rx="3" fill="#2F6F5E" />
+									<rect x="462" y="164" width="24" height="26" rx="3" fill="#2F6F5E" />
+									<text
+										x="458"
+										y="208"
+										font-family="'JetBrains Mono',monospace"
+										font-size="11"
+										font-weight="700"
+										fill="#6E675D"
+										text-anchor="middle"
+									>
+										УЗО
+									</text>
+									<rect
+										x="516"
+										y="146"
+										width="78"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="534" y="164" width="42" height="26" rx="3" fill="#A8873F" />
+									<text
+										x="555"
+										y="208"
+										font-family="'JetBrains Mono',monospace"
+										font-size="11"
+										font-weight="700"
+										fill="#6E675D"
+										text-anchor="middle"
+									>
+										БАЙПАС
+									</text>
+								</g>
+
+								<rect
+									x="200"
+									y="252"
+									width="400"
+									height="11"
+									rx="3"
+									fill="#CFC3B0"
+									stroke="#B0A38E"
+								/>
+								<g>
+									<rect
+										x="206"
+										y="266"
+										width="44"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="218" y="284" width="20" height="26" rx="3" fill="#35618C" />
+									<rect
+										x="256"
+										y="266"
+										width="44"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="268" y="284" width="20" height="26" rx="3" fill="#35618C" />
+									<rect
+										x="306"
+										y="266"
+										width="44"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="318" y="284" width="20" height="26" rx="3" fill="#35618C" />
+									<rect
+										x="356"
+										y="266"
+										width="44"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="368" y="284" width="20" height="26" rx="3" fill="#2F6F5E" />
+									<rect
+										x="406"
+										y="266"
+										width="44"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="418" y="284" width="20" height="26" rx="3" fill="#2F6F5E" />
+									<rect
+										x="456"
+										y="266"
+										width="44"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="468" y="284" width="20" height="26" rx="3" fill="#2F6F5E" />
+									<rect
+										x="506"
+										y="266"
+										width="44"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="518" y="284" width="20" height="26" rx="3" fill="#C08A2A" />
+									<rect
+										x="556"
+										y="266"
+										width="38"
+										height="72"
+										rx="5"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+									/>
+									<rect x="566" y="284" width="18" height="26" rx="3" fill="#C08A2A" />
+								</g>
+								<text
+									x="400"
+									y="358"
+									font-family="'JetBrains Mono',monospace"
+									font-size="11"
+									font-weight="700"
+									fill="#6E675D"
+									text-anchor="middle"
+								>
+									ГРУППЫ · СВЕТ · РОЗЕТКИ · РЕЗЕРВ
+								</text>
+
+								<rect
+									x="200"
+									y="382"
+									width="400"
+									height="11"
+									rx="3"
+									fill="#CFC3B0"
+									stroke="#B0A38E"
+								/>
+								<rect x="206" y="404" width="184" height="18" rx="4" fill="#35618C" opacity=".85" />
+								<rect x="410" y="404" width="184" height="18" rx="4" fill="#2F6F5E" opacity=".85" />
+								<g fill="#FFFDF8" opacity=".8">
+									<circle cx="226" cy="413" r="3" />
+									<circle cx="256" cy="413" r="3" />
+									<circle cx="286" cy="413" r="3" />
+									<circle cx="316" cy="413" r="3" />
+									<circle cx="346" cy="413" r="3" />
+									<circle cx="376" cy="413" r="3" />
+									<circle cx="430" cy="413" r="3" />
+									<circle cx="460" cy="413" r="3" />
+									<circle cx="490" cy="413" r="3" />
+									<circle cx="520" cy="413" r="3" />
+									<circle cx="550" cy="413" r="3" />
+									<circle cx="580" cy="413" r="3" />
+								</g>
+								<text
+									x="298"
+									y="440"
+									font-family="'JetBrains Mono',monospace"
+									font-size="11"
+									font-weight="700"
+									fill="#2A4E72"
+									text-anchor="middle"
+								>
+									ШИНА N
+								</text>
+								<text
+									x="502"
+									y="440"
+									font-family="'JetBrains Mono',monospace"
+									font-size="11"
+									font-weight="700"
+									fill="#245648"
+									text-anchor="middle"
+								>
+									ШИНА PE
+								</text>
+
+								<rect
+									x="206"
+									y="462"
+									width="388"
+									height="34"
+									rx="5"
+									fill="#FFFDF8"
+									stroke="#C6B9A5"
+								/>
+								<text
+									x="400"
+									y="484"
+									font-family="'JetBrains Mono',monospace"
+									font-size="11"
+									font-weight="600"
+									fill="#6E675D"
+									text-anchor="middle"
+								>
+									МАРКИРОВКА ФАЗ, N И PE · МОМЕНТ 2.5 Н·м
+								</text>
+							</svg>
+							<img
+								class="svc-media__img"
+								src="img/service/elektromontazh/hero-shchit.jpg"
+								width="1200"
+								height="900"
+								alt="Собранный вводно-распределительный щит WordMaster: вводной автомат, УЗИП, групповые автоматы и шины N и PE с маркировкой"
+								decoding="async"
+								fetchpriority="high"
+							/>
+						</div>
+						<figcaption class="svc-media__cap">
+							Щит собираем в цехе, привозим готовым и подключаем на объекте
+						</figcaption>
+					</figure>
+				</div>
+			</section>
+
+			<!-- ============================== НАВИГАЦИЯ ПО СТРАНИЦЕ ============================== -->
+			<nav class="svc-toc" id="svcToc" aria-label="Разделы страницы">
+				<div class="wrap svc-toc__in">
+					<a class="svc-toc__a" href="#opisanie">Об услуге</a>
+					<a class="svc-toc__a" href="#vidy-rabot">Виды работ</a>
+					<a class="svc-toc__a" href="#komu">Кому подходит</a>
+					<a class="svc-toc__a" href="#preimushchestva">Преимущества</a>
+					<a class="svc-toc__a" href="#etapy">Этапы</a>
+					<a class="svc-toc__a" href="#stoimost">Стоимость</a>
+					<a class="svc-toc__a" href="#faq">Вопросы</a>
+					<a class="svc-toc__a" href="#zayavka">Заявка</a>
+				</div>
+			</nav>
+
+			<!-- ============================== 2. ОПИСАНИЕ ============================== -->
+			<section class="svc-sec" id="opisanie" aria-labelledby="svcAboutT">
+				<div class="wrap">
+					<div class="svc-about">
+						<div class="svc-about__text">
+							<p class="svc-eyebrow">Об услуге</p>
+							<h2 class="svc-h2" id="svcAboutT">
+								Что такое электромонтаж и чем он отличается от «поменять розетку»
+							</h2>
+
+							<p class="svc-p">
+								Электромонтаж — это не набор отдельных точек, а связанная система: ввод, щит,
+								группы, защита и заземление работают вместе. Если сечение кабеля не соответствует
+								номиналу автомата, а нулевая и защитная шина объединены «как получилось», розетка
+								может работать годами — а защита не сработает в тот момент, когда она нужна.
+							</p>
+							<p class="svc-p">
+								Поэтому мы начинаем не со штробления, а с расчёта. Считаем реальную нагрузку по
+								приборам, которые у вас есть и которые появятся, подбираем сечение по току и способу
+								прокладки, номиналы и характеристики автоматов, класс УЗИП. Отдельно проверяем
+								состояние ввода и контура заземления: в Донецке и Макеевке сеть часто просаживается,
+								и это влияет на выбор оборудования сильнее, чем площадь объекта.
+							</p>
+
+							<h3 class="svc-h3">Когда нужен электромонтаж, а не точечный ремонт</h3>
+							<ul class="svc-list">
+								<li><span>Автоматы выбивает под нагрузкой, а причина не в одном приборе</span></li>
+								<li>
+									<span>В щите нет разделения на группы, нет УЗО или защитного проводника PE</span>
+								</li>
+								<li>
+									<span>
+										Старая алюминиевая проводка, скрутки в распаечных коробках, греющиеся розетки
+									</span>
+								</li>
+								<li>
+									<span>
+										Появилась мощная техника: электрокотёл, варочная панель, духовка, насос,
+										кондиционеры
+									</span>
+								</li>
+								<li>
+									<span>
+										Планируется резервное питание — нужна отдельная резервная группа и корректный
+										ввод
+									</span>
+								</li>
+								<li>
+									<span>
+										Ремонт или новое строительство: электрику делают до отделки, переделывать потом
+										дороже
+									</span>
+								</li>
+							</ul>
+
+							<div class="svc-note">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<circle cx="12" cy="12" r="9" />
+									<path d="M12 16v-4M12 8h.01" />
+								</svg>
+								<p>
+									Если задача локальная — заменить одну розетку или перенести выключатель — мы тоже
+									беремся. Но на замере всё равно смотрим ввод и щит: часто выясняется, что проблема
+									не в точке, а в группе.
+								</p>
+							</div>
+						</div>
+
+						<figure class="svc-media">
+							<div class="svc-media__frame">
+								<svg
+									class="svc-media__vec"
+									viewBox="0 0 800 600"
+									role="img"
+									aria-label="Прокладка кабельной трассы в стене: гофрированная труба, распаечная коробка с клеммами, подрозетники и кабель с тремя жилами."
+								>
+									<defs>
+										<linearGradient id="sv2bg" x1="0" y1="0" x2=".3" y2="1">
+											<stop offset="0" stop-color="#FFFCF6" />
+											<stop offset="1" stop-color="#EFE6D6" />
+										</linearGradient>
+										<linearGradient id="sv2wall" x1="0" y1="0" x2=".2" y2="1">
+											<stop offset="0" stop-color="#F4ECE0" />
+											<stop offset="1" stop-color="#E0D4C0" />
+										</linearGradient>
+									</defs>
+									<rect width="800" height="600" fill="url(#sv2bg)" />
+									<rect
+										x="60"
+										y="60"
+										width="680"
+										height="480"
+										rx="10"
+										fill="url(#sv2wall)"
+										stroke="#C6B9A5"
+										stroke-width="2"
+									/>
+									<g stroke="#CDBB9C" stroke-width="1" opacity=".7">
+										<path d="M60 150h680M60 240h680M60 330h680M60 420h680" />
+										<path
+											d="M180 60v90M300 150v90M180 240v90M300 330v90M420 60v90M540 150v90M420 240v90M540 330v90M660 60v90M660 240v90"
+										/>
+									</g>
+
+									<rect
+										x="196"
+										y="90"
+										width="72"
+										height="420"
+										rx="6"
+										fill="#D8CCB8"
+										stroke="#B7AB97"
+									/>
+									<path d="M232 96v408" stroke="#8E8271" stroke-width="26" stroke-linecap="round" />
+									<g stroke="#B7AB97" stroke-width="3" opacity=".9">
+										<path
+											d="M220 110h24M220 130h24M220 150h24M220 170h24M220 190h24M220 210h24M220 230h24M220 250h24M220 270h24M220 290h24M220 310h24M220 330h24M220 350h24M220 370h24M220 390h24M220 410h24M220 430h24M220 450h24M220 470h24M220 490h24"
+										/>
+									</g>
+
+									<rect
+										x="380"
+										y="130"
+										width="150"
+										height="130"
+										rx="10"
+										fill="#FFFDF8"
+										stroke="#C6B9A5"
+										stroke-width="2"
+									/>
+									<circle cx="455" cy="195" r="46" fill="#F3EBDE" stroke="#C0B39E" />
+									<g>
+										<circle cx="435" cy="180" r="9" fill="#9C3B2E" />
+										<circle cx="475" cy="180" r="9" fill="#35618C" />
+										<circle cx="455" cy="216" r="9" fill="#2F6F5E" />
+									</g>
+									<path
+										d="M268 195h112"
+										stroke="#8E8271"
+										stroke-width="16"
+										stroke-linecap="round"
+									/>
+									<text
+										x="455"
+										y="284"
+										font-family="'JetBrains Mono',monospace"
+										font-size="13"
+										font-weight="700"
+										fill="#6E675D"
+										text-anchor="middle"
+									>
+										РАСПАЕЧНАЯ КОРОБКА
+									</text>
+
+									<g>
+										<circle
+											cx="420"
+											cy="400"
+											r="44"
+											fill="#FFFDF8"
+											stroke="#C6B9A5"
+											stroke-width="2"
+										/>
+										<circle cx="420" cy="400" r="28" fill="#F3EBDE" stroke="#C0B39E" />
+										<circle
+											cx="600"
+											cy="400"
+											r="44"
+											fill="#FFFDF8"
+											stroke="#C6B9A5"
+											stroke-width="2"
+										/>
+										<circle cx="600" cy="400" r="28" fill="#F3EBDE" stroke="#C0B39E" />
+										<path
+											d="M232 400h144M464 400h92"
+											stroke="#8E8271"
+											stroke-width="16"
+											stroke-linecap="round"
+										/>
+									</g>
+
+									<g>
+										<path
+											d="M560 190h130"
+											stroke="#4A453D"
+											stroke-width="22"
+											stroke-linecap="round"
+										/>
+										<path
+											d="M640 182h56"
+											stroke="#9C3B2E"
+											stroke-width="6"
+											stroke-linecap="round"
+										/>
+										<path
+											d="M640 192h56"
+											stroke="#35618C"
+											stroke-width="6"
+											stroke-linecap="round"
+										/>
+										<path
+											d="M640 202h56"
+											stroke="#2F6F5E"
+											stroke-width="6"
+											stroke-linecap="round"
+										/>
+									</g>
+									<text
+										x="628"
+										y="238"
+										font-family="'JetBrains Mono',monospace"
+										font-size="13"
+										font-weight="700"
+										fill="#6E675D"
+										text-anchor="middle"
+									>
+										ВВГнг(А)-LS 3×2.5
+									</text>
+									<text
+										x="628"
+										y="258"
+										font-family="'JetBrains Mono',monospace"
+										font-size="11"
+										font-weight="600"
+										fill="#8B8172"
+										text-anchor="middle"
+									>
+										ГОСТ 31996-2012 · медь
+									</text>
+
+									<text
+										x="232"
+										y="540"
+										font-family="'JetBrains Mono',monospace"
+										font-size="13"
+										font-weight="700"
+										fill="#6E675D"
+										text-anchor="middle"
+									>
+										ГОФРА Ø20
+									</text>
+									<text
+										x="510"
+										y="478"
+										font-family="'JetBrains Mono',monospace"
+										font-size="13"
+										font-weight="700"
+										fill="#6E675D"
+										text-anchor="middle"
+									>
+										ПОДРОЗЕТНИКИ · ШАГ 71 мм
+									</text>
+								</svg>
+								<img
+									class="svc-media__img"
+									src="img/service/elektromontazh/opisanie-montazh.jpg"
+									width="1000"
+									height="750"
+									alt="Прокладка кабельной трассы в стене: гофрированная труба, распаечная коробка с клеммами и подрозетники"
+									loading="lazy"
+									decoding="async"
+								/>
+							</div>
+							<figcaption class="svc-media__cap">
+								Трассы размечаем по проекту, кабель ведём в гофре или кабель-канале
+							</figcaption>
+						</figure>
+					</div>
+				</div>
+			</section>
+
+			<!-- ============================== 3. ВИДЫ РАБОТ ============================== -->
+			<section class="svc-sec svc-sec--band" id="vidy-rabot" aria-labelledby="svcWorksT">
+				<div class="wrap">
+					<div class="svc-head">
+						<p class="svc-eyebrow">Виды работ</p>
+						<h2 class="svc-h2" id="svcWorksT">Что конкретно делаем на объекте</h2>
+						<p class="svc-sub">
+							Перечень ниже — то, из чего собирается смета. Можно взять всё под ключ или только
+							нужные пункты: например, собрать щит, а трассы оставить вашему электрику.
+						</p>
+					</div>
+
+					<ul class="svc-works">
+						<li class="svc-work svc-work--oxide">
+							<span class="svc-work__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M4 7h6a3 3 0 0 1 3 3v4a3 3 0 0 0 3 3h4" />
+									<circle cx="4" cy="7" r="1.6" />
+									<circle cx="20" cy="17" r="1.6" />
+								</svg>
+							</span>
+							<h3 class="svc-work__t">Кабельные линии</h3>
+							<ul>
+								<li>Разметка трасс, штробление или прокладка в гофре и кабель-канале</li>
+								<li>Кабель ВВГнг(А)-LS по ГОСТ 31996-2012, сечение по расчёту тока</li>
+								<li>Раздельные группы: свет, розетки, мощная техника, резерв</li>
+								<li>Опрессовка НШВИ, маркировка жил и линий</li>
+							</ul>
+						</li>
+
+						<li class="svc-work svc-work--amber">
+							<span class="svc-work__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<rect x="3" y="3" width="18" height="18" rx="2.5" />
+									<path d="M7 8h2M11 8h2M15 8h2M7 14h2M11 14h2M15 14h2" />
+								</svg>
+							</span>
+							<h3 class="svc-work__t">Сборка и монтаж щитов</h3>
+							<ul>
+								<li>Вводной автомат, дифзащита и УЗО по группам</li>
+								<li>УЗИП класса 2 и 3, координация с вводной защитой</li>
+								<li>Раздельные шины N и PE, главная заземляющая шина</li>
+								<li>Байпас 1-0-2 для обслуживания без обесточивания</li>
+							</ul>
+						</li>
+
+						<li class="svc-work svc-work--slate">
+							<span class="svc-work__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<circle cx="12" cy="12" r="8.5" />
+									<path d="M9.5 10v4M14.5 10v4" />
+								</svg>
+							</span>
+							<h3 class="svc-work__t">Розетки, свет, управление</h3>
+							<ul>
+								<li>Установка подрозетников и электроустановочных изделий</li>
+								<li>Проходные и перекрёстные схемы, диммирование</li>
+								<li>Отдельные линии под духовку, панель, кондиционер, насос</li>
+								<li>Слаботочные трассы отдельно от силовых</li>
+							</ul>
+						</li>
+
+						<li class="svc-work svc-work--patina">
+							<span class="svc-work__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M12 3v9" />
+									<path d="M6 12h12" />
+									<path d="M8 16h8" />
+									<path d="M10 20h4" />
+								</svg>
+							</span>
+							<h3 class="svc-work__t">Заземление и уравнивание</h3>
+							<ul>
+								<li>Контур заземления, ввод PE в щит, ГЗШ</li>
+								<li>Уравнивание потенциалов: трубы, корпус котла, металлконструкции</li>
+								<li>Проверка сопротивления контура прибором</li>
+								<li>Разделение PEN при реконструкции старого ввода</li>
+							</ul>
+						</li>
+
+						<li class="svc-work svc-work--copper">
+							<span class="svc-work__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M13 2 4 14h6l-1 8 9-12h-6z" />
+								</svg>
+							</span>
+							<h3 class="svc-work__t">Подключение резерва</h3>
+							<ul>
+								<li>Выделение резервной группы в щите, расчёт её нагрузки</li>
+								<li>Монтаж инвертора и аккумуляторных модулей, связь по CAN/RS485</li>
+								<li>АВР, защита по постоянному и переменному току</li>
+								<li>Проверка перехода на резерв под реальной нагрузкой</li>
+							</ul>
+						</li>
+
+						<li class="svc-work svc-work--brass">
+							<span class="svc-work__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path
+										d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"
+									/>
+								</svg>
+							</span>
+							<h3 class="svc-work__t">Замена ввода и реконструкция</h3>
+							<ul>
+								<li>Замена алюминия на медь, перенос и расширение щита</li>
+								<li>Переход на трёхфазный ввод, распределение по фазам</li>
+								<li>Ревизия скруток, замена распаечных коробок на клеммы</li>
+								<li>Приведение схемы в соответствие ПУЭ-7</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<!-- ============================== 4. КОМУ ПОДХОДИТ ============================== -->
+			<section class="svc-sec" id="komu" aria-labelledby="svcAudT">
+				<div class="wrap">
+					<div class="svc-head">
+						<p class="svc-eyebrow">Кому подходит</p>
+						<h2 class="svc-h2" id="svcAudT">С какими объектами работаем</h2>
+						<p class="svc-sub">
+							Задачи у разных объектов отличаются. Ниже — что обычно оказывается главным в каждом
+							случае.
+						</p>
+					</div>
+
+					<ul class="svc-aud">
+						<li class="svc-aud__i">
+							<span class="svc-aud__n mono" aria-hidden="true">01</span>
+							<h3 class="svc-aud__t">Квартиры</h3>
+							<p>
+								Однофазный ввод, ограниченное место под щит, соседи снизу. Важно аккуратно пройти
+								трассы, разделить группы и не перегрузить ввод при добавлении мощной техники.
+							</p>
+							<p class="svc-aud__k">
+								Часто нужно: перенос щита, УЗО на «мокрые» зоны, отдельная линия под духовку и
+								панель.
+							</p>
+						</li>
+						<li class="svc-aud__i">
+							<span class="svc-aud__n mono" aria-hidden="true">02</span>
+							<h3 class="svc-aud__t">Частные дома и дачи</h3>
+							<p>
+								Свой ввод, скважинный насос, котёл, иногда три фазы. Здесь ключевое — заземление,
+								защита от грозовых импульсов и корректный расчёт резервной группы.
+							</p>
+							<p class="svc-aud__k">
+								Часто нужно: контур заземления, УЗИП, резерв на котёл и свет.
+							</p>
+						</li>
+						<li class="svc-aud__i">
+							<span class="svc-aud__n mono" aria-hidden="true">03</span>
+							<h3 class="svc-aud__t">Магазины, офисы, кафе</h3>
+							<p>
+								Работы нужно вести так, чтобы объект не останавливался надолго. Планируем окна
+								отключения, ведём монтаж по группам, отдельно считаем холодильное и кухонное
+								оборудование.
+							</p>
+							<p class="svc-aud__k">
+								Часто нужно: разделение по фазам, аварийное освещение, защита касс и терминалов.
+							</p>
+						</li>
+						<li class="svc-aud__i">
+							<span class="svc-aud__n mono" aria-hidden="true">04</span>
+							<h3 class="svc-aud__t">Объекты с резервом и серверные</h3>
+							<p>
+								Простой недопустим, поэтому важны селективность защиты, стоечное исполнение 19″ и
+								корректный переход на инвертор без «моргания» техники.
+							</p>
+							<p class="svc-aud__k">Часто нужно: стойка, УЗИП T2+T3, отдельная резервная шина.</p>
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<!-- ============================== 5. ПРЕИМУЩЕСТВА ============================== -->
+			<section class="svc-sec svc-sec--band" id="preimushchestva" aria-labelledby="svcAdvT">
+				<div class="wrap">
+					<div class="svc-head">
+						<p class="svc-eyebrow">Почему к нам</p>
+						<h2 class="svc-h2" id="svcAdvT">Что вы получаете, кроме проложенного кабеля</h2>
+					</div>
+
+					<ul class="svc-adv">
+						<li class="svc-adv__i">
+							<span class="svc-adv__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M6 3h8l4 4v14H6z" />
+									<path d="M14 3v4h4" />
+									<path d="M9 13h6M9 17h4" />
+								</svg>
+							</span>
+							<h3>Смета фиксируется до работ</h3>
+							<p>
+								Перечень работ и материалов согласуем на бумаге. Если по ходу вскрывается скрытая
+								проблема — сначала показываем и согласуем, потом делаем.
+							</p>
+						</li>
+						<li class="svc-adv__i">
+							<span class="svc-adv__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M12 21s7-3.4 7-9V5.6L12 3 5 5.6V12c0 5.6 7 9 7 9z" />
+									<path d="m9.2 12 2.2 2.2 4.4-4.4" />
+								</svg>
+							</span>
+							<h3>Допуск и квалификация</h3>
+							<p>
+								Членство в СРО, IV группа по электробезопасности до 1000 В. Работы ведут
+								аттестованные монтажники, а не «мастер на час».
+							</p>
+						</li>
+						<li class="svc-adv__i">
+							<span class="svc-adv__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M3 12h4l3 7 4-14 3 7h4" />
+								</svg>
+							</span>
+							<h3>Замер прибором, а не на глаз</h3>
+							<p>
+								Смотрим напряжение под нагрузкой, состояние ввода и сопротивление контура. Расчёт
+								опирается на измерения, а не на предположения.
+							</p>
+						</li>
+						<li class="svc-adv__i">
+							<span class="svc-adv__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M4 7h6a3 3 0 0 1 3 3v4a3 3 0 0 0 3 3h4" />
+									<circle cx="4" cy="7" r="1.6" />
+									<circle cx="20" cy="17" r="1.6" />
+								</svg>
+							</span>
+							<h3>Материалы по ГОСТ</h3>
+							<p>
+								Кабель с честным сечением по ГОСТ 31996-2012, автоматы и УЗИП проверенных
+								производителей. Спецификация и чеки — вам.
+							</p>
+						</li>
+						<li class="svc-adv__i">
+							<span class="svc-adv__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<circle cx="12" cy="12" r="8.5" />
+									<path d="M12 7.5V12l3.2 2" />
+								</svg>
+							</span>
+							<h3>Гарантия 3 года</h3>
+							<p>
+								На электромонтаж — три года. На оборудование действует гарантия производителя.
+								Приедем и устраним, если что-то проявится после сдачи.
+							</p>
+						</li>
+						<li class="svc-adv__i">
+							<span class="svc-adv__ico" aria-hidden="true">
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.9"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M13 2 4 14h6l-1 8 9-12h-6z" />
+								</svg>
+							</span>
+							<h3>Монтаж и резерв — один подрядчик</h3>
+							<p>
+								Щит, проводка, инвертор и аккумуляторы проектируются вместе. Не придётся стыковать
+								двух исполнителей и искать, кто отвечает за несовместимость.
+							</p>
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<!-- ============================== 6. ЭТАПЫ ============================== -->
+			<section class="svc-sec" id="etapy" aria-labelledby="svcStepsT">
+				<div class="wrap">
+					<div class="svc-head">
+						<p class="svc-eyebrow">Как проходит работа</p>
+						<h2 class="svc-h2" id="svcStepsT">От обращения до включённого света</h2>
+						<p class="svc-sub">
+							Срок зависит от объёма и материала стен — его называем в смете, а не «в среднем по
+							рынку».
+						</p>
+					</div>
+
+					<ol class="svc-steps">
+						<li class="svc-step">
+							<span class="svc-step__n mono">01</span>
+							<div class="svc-step__b">
+								<h3>Заявка и уточнение задачи</h3>
+								<p>
+									Вы описываете объект и что беспокоит: выбивает автоматы, планируется ремонт, нужен
+									резерв. Задаём конкретные вопросы по приборам и вводу, чтобы приехать с нужным
+									инструментом.
+								</p>
+								<span class="svc-step__out">Итог: понятная задача и время выезда</span>
+							</div>
+						</li>
+						<li class="svc-step">
+							<span class="svc-step__n mono">02</span>
+							<div class="svc-step__b">
+								<h3>Выезд, замер и аудит</h3>
+								<p>
+									Смотрим вводной щит, замеряем напряжение под нагрузкой, проверяем заземление и
+									состояние линий, обмеряем трассы. Выезд и расчёт в Донецке, Макеевке и пригороде
+									до 30 км — бесплатно.
+								</p>
+								<span class="svc-step__out">Итог: измерения и обмеры на руках</span>
+							</div>
+						</li>
+						<li class="svc-step">
+							<span class="svc-step__n mono">03</span>
+							<div class="svc-step__b">
+								<h3>Схема и фиксированная смета</h3>
+								<p>
+									Считаем нагрузки, подбираем сечения и номиналы, рисуем однолинейную схему щита.
+									Даём спецификацию материалов и перечень работ с суммой. Сумма фиксируется до
+									начала.
+								</p>
+								<span class="svc-step__out">Итог: схема, спецификация, цена</span>
+							</div>
+						</li>
+						<li class="svc-step">
+							<span class="svc-step__n mono">04</span>
+							<div class="svc-step__b">
+								<h3>Монтаж и сборка щита</h3>
+								<p>
+									Щит собираем в цехе и привозим готовым. На объекте прокладываем трассы, ставим
+									подрозетники, подключаем группы, устраиваем заземление. Окна отключения согласуем
+									заранее.
+								</p>
+								<span class="svc-step__out">Итог: смонтированная система</span>
+							</div>
+						</li>
+						<li class="svc-step">
+							<span class="svc-step__n mono">05</span>
+							<div class="svc-step__b">
+								<h3>Пусконаладка и сдача</h3>
+								<p>
+									Проверяем затяжку, прозваниваем линии, тестируем УЗО и переход на резерв под
+									нагрузкой. Показываем, что и где отключается, отдаём схему щита и подписываем
+									гарантию.
+								</p>
+								<span class="svc-step__out">Итог: работающая система и документы</span>
+							</div>
+						</li>
+					</ol>
+				</div>
+			</section>
+
+			<!-- ============================== 7. СТОИМОСТЬ ============================== -->
+			<section class="svc-sec svc-sec--band" id="stoimost" aria-labelledby="svcPriceT">
+				<div class="wrap">
+					<div class="svc-head">
+						<p class="svc-eyebrow">Стоимость</p>
+						<h2 class="svc-h2" id="svcPriceT">Из чего складывается цена электромонтажа</h2>
+						<p class="svc-sub">
+							Мы не публикуем «цену за точку»: она ничего не говорит о реальной смете. Ниже —
+							факторы, которые действительно меняют сумму, и порядок расчёта.
+						</p>
+					</div>
+
+					<div class="svc-price">
+						<div class="svc-price__factors">
+							<h3 class="svc-h3">Что влияет на сумму</h3>
+							<ul class="svc-factors">
+								<li>
+									<b>Объём и длина трасс</b>
+									<span>количество точек и метраж кабельных линий от щита до потребителей</span>
+								</li>
+								<li>
+									<b>Материал стен</b>
+									<span>
+										штробление бетона, кирпича и газоблока отличается по трудоёмкости; в
+										гипсокартоне трассы дешевле
+									</span>
+								</li>
+								<li>
+									<b>Сечение и марка кабеля</b>
+									<span>медь по ГОСТ дороже усечённых ТУ, но это то, что нельзя экономить</span>
+								</li>
+								<li>
+									<b>Щит и защита</b>
+									<span>
+										модульность корпуса, количество групп, УЗО и дифавтоматы, класс и число УЗИП,
+										наличие байпаса
+									</span>
+								</li>
+								<li>
+									<b>Состояние существующей сети</b>
+									<span>
+										замена алюминия, разделение PEN, ревизия скруток — это отдельный объём работ
+									</span>
+								</li>
+								<li>
+									<b>Заземление</b>
+									<span>есть ли контур, нужно ли его устраивать и замерять сопротивление</span>
+								</li>
+								<li>
+									<b>Интеграция резерва</b>
+									<span>выделение резервной группы, монтаж инвертора и АКБ, АВР и наладка</span>
+								</li>
+								<li>
+									<b>Условия доступа и сроки</b>
+									<span>работающий объект, ночные окна, поэтапная сдача помещений</span>
+								</li>
+							</ul>
+						</div>
+
+						<div class="svc-price__side">
+							<figure class="svc-media svc-media--sm">
+								<div class="svc-media__frame">
+									<svg
+										class="svc-media__vec"
+										viewBox="0 0 800 600"
+										role="img"
+										aria-label="Замер напряжения анализатором сети под нагрузкой: прибор с осциллограммой, токовые клещи на вводных кабелях и однолинейная схема в блокноте."
+									>
+										<defs>
+											<linearGradient id="sv3bg" x1="0" y1="0" x2=".3" y2="1">
+												<stop offset="0" stop-color="#FFFCF6" />
+												<stop offset="1" stop-color="#EFE6D6" />
+											</linearGradient>
+											<linearGradient id="sv3dev" x1="0" y1="0" x2=".3" y2="1">
+												<stop offset="0" stop-color="#FFFFFF" />
+												<stop offset="1" stop-color="#E4DACA" />
+											</linearGradient>
+											<linearGradient id="sv3scr" x1="0" y1="0" x2=".2" y2="1">
+												<stop offset="0" stop-color="#2B2620" />
+												<stop offset="1" stop-color="#14110D" />
+											</linearGradient>
+										</defs>
+										<rect width="800" height="600" fill="url(#sv3bg)" />
+										<ellipse cx="400" cy="548" rx="260" ry="16" fill="#6B5A3E" opacity=".1" />
+
+										<rect
+											x="88"
+											y="96"
+											width="330"
+											height="404"
+											rx="18"
+											fill="url(#sv3dev)"
+											stroke="#C6B9A5"
+											stroke-width="2"
+										/>
+										<rect x="108" y="96" width="290" height="5" rx="2.5" fill="#2F6F5E" />
+										<rect
+											x="118"
+											y="132"
+											width="270"
+											height="164"
+											rx="8"
+											fill="url(#sv3scr)"
+											stroke="#A79C8B"
+										/>
+										<path
+											d="M132 214q18-42 36 0t36 0t36 0t36 0t36 0t36 0"
+											fill="none"
+											stroke="#7FE3C4"
+											stroke-width="3"
+											stroke-linecap="round"
+										/>
+										<path
+											d="M132 214h242"
+											stroke="#5E7A70"
+											stroke-width="1"
+											stroke-dasharray="5 5"
+										/>
+										<text
+											x="132"
+											y="172"
+											font-family="'JetBrains Mono',monospace"
+											font-size="30"
+											font-weight="700"
+											fill="#E8A94E"
+										>
+											198 В
+										</text>
+										<text
+											x="374"
+											y="172"
+											font-family="'JetBrains Mono',monospace"
+											font-size="13"
+											font-weight="600"
+											fill="#8A7C64"
+											text-anchor="end"
+										>
+											под нагрузкой
+										</text>
+										<text
+											x="132"
+											y="284"
+											font-family="'JetBrains Mono',monospace"
+											font-size="12"
+											font-weight="600"
+											fill="#8A7C64"
+										>
+											ПРОСАДКА · 19:40 · ФАЗА A
+										</text>
+
+										<g fill="#EFE7DA" stroke="#C6B9A5">
+											<rect x="118" y="316" width="80" height="42" rx="6" />
+											<rect x="212" y="316" width="80" height="42" rx="6" />
+											<rect x="306" y="316" width="82" height="42" rx="6" />
+										</g>
+										<g
+											font-family="'JetBrains Mono',monospace"
+											font-size="12"
+											font-weight="700"
+											fill="#6E675D"
+											text-anchor="middle"
+										>
+											<text x="158" y="342">L1</text>
+											<text x="252" y="342">L2</text>
+											<text x="347" y="342">L3</text>
+										</g>
+										<circle cx="128" cy="392" r="6" fill="#2F6F5E" />
+										<circle cx="152" cy="392" r="6" fill="#C08A2A" />
+										<text
+											x="172"
+											y="397"
+											font-family="'JetBrains Mono',monospace"
+											font-size="12"
+											font-weight="600"
+											fill="#6E675D"
+										>
+											ЗАПИСЬ 24 ч
+										</text>
+										<text
+											x="253"
+											y="452"
+											font-family="'JetBrains Mono',monospace"
+											font-size="13"
+											font-weight="700"
+											fill="#6E675D"
+											text-anchor="middle"
+										>
+											АНАЛИЗАТОР СЕТИ
+										</text>
+
+										<g>
+											<path
+												d="M418 200h120"
+												stroke="#4A453D"
+												stroke-width="20"
+												stroke-linecap="round"
+											/>
+											<path
+												d="M418 268h120"
+												stroke="#4A453D"
+												stroke-width="20"
+												stroke-linecap="round"
+											/>
+											<circle
+												cx="480"
+												cy="200"
+												r="34"
+												fill="none"
+												stroke="#C08A2A"
+												stroke-width="12"
+											/>
+											<circle
+												cx="480"
+												cy="268"
+												r="34"
+												fill="none"
+												stroke="#C08A2A"
+												stroke-width="12"
+											/>
+											<path d="M514 200h40M514 268h40" stroke="#C08A2A" stroke-width="5" />
+										</g>
+										<text
+											x="500"
+											y="330"
+											font-family="'JetBrains Mono',monospace"
+											font-size="12"
+											font-weight="700"
+											fill="#6E675D"
+											text-anchor="middle"
+										>
+											ТОКОВЫЕ КЛЕЩИ
+										</text>
+
+										<rect
+											x="576"
+											y="150"
+											width="164"
+											height="230"
+											rx="10"
+											fill="#FFFDF8"
+											stroke="#C6B9A5"
+											stroke-width="2"
+										/>
+										<g stroke="#9C3B2E" stroke-width="3" fill="none">
+											<path d="M604 186v40h108" />
+										</g>
+										<g stroke="#35618C" stroke-width="3" fill="none"><path d="M604 250h108" /></g>
+										<g stroke="#2F6F5E" stroke-width="3" fill="none"><path d="M604 274h108" /></g>
+										<g fill="#FFFDF8" stroke="#6E675D" stroke-width="2">
+											<rect x="640" y="212" width="30" height="26" rx="4" />
+											<rect x="686" y="212" width="26" height="26" rx="4" />
+										</g>
+										<g stroke="#CDBB9C" stroke-width="1">
+											<path d="M596 310h124M596 330h124M596 350h84" />
+										</g>
+										<text
+											x="658"
+											y="404"
+											font-family="'JetBrains Mono',monospace"
+											font-size="12"
+											font-weight="700"
+											fill="#6E675D"
+											text-anchor="middle"
+										>
+											ОДНОЛИНЕЙНАЯ СХЕМА
+										</text>
+									</svg>
+									<img
+										class="svc-media__img"
+										src="img/service/elektromontazh/stoimost-zamer.jpg"
+										width="1000"
+										height="750"
+										alt="Инженер замеряет напряжение анализатором сети под нагрузкой, токовые клещи на вводных кабелях"
+										loading="lazy"
+										decoding="async"
+									/>
+								</div>
+								<figcaption class="svc-media__cap">
+									Без замера можно назвать только ориентир — и мы честно об этом говорим
+								</figcaption>
+							</figure>
+
+							<div class="svc-calc">
+								<h3 class="svc-h3">Как считается смета</h3>
+								<ol>
+									<li>
+										<b>Замер и обмер.</b>
+										Фиксируем состояние ввода, длину трасс, материал стен.
+									</li>
+									<li>
+										<b>Расчёт нагрузок.</b>
+										Считаем ток по приборам, подбираем сечения и номиналы.
+									</li>
+									<li>
+										<b>Спецификация.</b>
+										Материалы отдельной строкой, работы отдельной — видно, за что платите.
+									</li>
+									<li>
+										<b>Фиксация.</b>
+										Сумма и перечень закрепляются до начала работ.
+									</li>
+								</ol>
+							</div>
+
+							<div class="svc-extra">
+								<h3 class="svc-h3">Считается отдельно</h3>
+								<ul>
+									<li>Оборудование резерва: инвертор, аккумуляторы, стабилизатор</li>
+									<li>Чистовые электроустановочные изделия и светильники по вашему выбору</li>
+									<li>Восстановительная отделка после штробления</li>
+								</ul>
+							</div>
+
+							<a
+								class="svc-btn svc-btn--primary svc-btn--full"
+								href="tel:+79491203890"
+								data-form="consult"
+							>
+								<span>Получить расчёт по объекту</span>
+								<svg
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2.1"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									aria-hidden="true"
+								>
+									<path d="M5 12h13" />
+									<path d="m12.5 6 6 6-6 6" />
+								</svg>
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ============================== 8. FAQ ============================== -->
+			<section class="svc-sec" id="faq" aria-labelledby="svcFaqT">
+				<div class="wrap wrap--narrow">
+					<div class="svc-head">
+						<p class="svc-eyebrow">Вопросы и ответы</p>
+						<h2 class="svc-h2" id="svcFaqT">Что спрашивают перед заказом</h2>
+					</div>
+
+					<div class="svc-faq" id="svcFaq">
+						<div class="svc-faq__item" data-open="1">
+							<h3 class="svc-faq__q">
+								<button
+									class="svc-faq__btn"
+									type="button"
+									id="svfq1b"
+									aria-expanded="true"
+									aria-controls="svfq1p"
+								>
+									<span>Можно ли узнать стоимость без выезда?</span>
+									<span class="svc-faq__ico" aria-hidden="true">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2.4"
+											stroke-linecap="round"
+										>
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</span>
+								</button>
+							</h3>
+							<div class="svc-faq__panel" id="svfq1p" role="region" aria-labelledby="svfq1b">
+								<div class="svc-faq__inner">
+									<p>
+										Ориентир — да: по плану объекта, фото щита и списку приборов. Точная смета
+										появляется после замера: до него неизвестны состояние ввода, длина трасс и
+										материал стен.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="svc-faq__item">
+							<h3 class="svc-faq__q">
+								<button
+									class="svc-faq__btn"
+									type="button"
+									id="svfq2b"
+									aria-expanded="false"
+									aria-controls="svfq2p"
+								>
+									<span>Что делать со старой алюминиевой проводкой?</span>
+									<span class="svc-faq__ico" aria-hidden="true">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2.4"
+											stroke-linecap="round"
+										>
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</span>
+								</button>
+							</h3>
+							<div class="svc-faq__panel" id="svfq2p" role="region" aria-labelledby="svfq2b">
+								<div class="svc-faq__inner">
+									<p>
+										Меняем на медь по ГОСТ 31996-2012. Сечение считаем по току нагрузки и способу
+										прокладки, группы разделяем: свет, розетки и мощная техника отдельно.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="svc-faq__item">
+							<h3 class="svc-faq__q">
+								<button
+									class="svc-faq__btn"
+									type="button"
+									id="svfq3b"
+									aria-expanded="false"
+									aria-controls="svfq3p"
+								>
+									<span>Придётся ли отключать весь объект на время работ?</span>
+									<span class="svc-faq__ico" aria-hidden="true">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2.4"
+											stroke-linecap="round"
+										>
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</span>
+								</button>
+							</h3>
+							<div class="svc-faq__panel" id="svfq3p" role="region" aria-labelledby="svfq3b">
+								<div class="svc-faq__inner">
+									<p>
+										Полное отключение нужно только на этапе замены ввода и сборки щита. Остальные
+										работы ведём по группам, окно отключения согласуем заранее.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="svc-faq__item">
+							<h3 class="svc-faq__q">
+								<button
+									class="svc-faq__btn"
+									type="button"
+									id="svfq4b"
+									aria-expanded="false"
+									aria-controls="svfq4p"
+								>
+									<span>Кто закупает материалы?</span>
+									<span class="svc-faq__ico" aria-hidden="true">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2.4"
+											stroke-linecap="round"
+										>
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</span>
+								</button>
+							</h3>
+							<div class="svc-faq__panel" id="svfq4p" role="region" aria-labelledby="svfq4b">
+								<div class="svc-faq__inner">
+									<p>
+										По умолчанию мы — по согласованной спецификации, с чеками. Если материалы ваши,
+										проверяем марку кабеля, сечение и номиналы до монтажа.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="svc-faq__item">
+							<h3 class="svc-faq__q">
+								<button
+									class="svc-faq__btn"
+									type="button"
+									id="svfq5b"
+									aria-expanded="false"
+									aria-controls="svfq5p"
+								>
+									<span>Какая гарантия на работы?</span>
+									<span class="svc-faq__ico" aria-hidden="true">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2.4"
+											stroke-linecap="round"
+										>
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</span>
+								</button>
+							</h3>
+							<div class="svc-faq__panel" id="svfq5p" role="region" aria-labelledby="svfq5b">
+								<div class="svc-faq__inner">
+									<p>
+										3 года на электромонтаж. На оборудование действует гарантия производителя. Смета
+										и перечень работ фиксируются до начала.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="svc-faq__item">
+							<h3 class="svc-faq__q">
+								<button
+									class="svc-faq__btn"
+									type="button"
+									id="svfq6b"
+									aria-expanded="false"
+									aria-controls="svfq6p"
+								>
+									<span>Можно ли подключить инвертор к существующей проводке?</span>
+									<span class="svc-faq__ico" aria-hidden="true">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2.4"
+											stroke-linecap="round"
+										>
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</span>
+								</button>
+							</h3>
+							<div class="svc-faq__panel" id="svfq6p" role="region" aria-labelledby="svfq6b">
+								<div class="svc-faq__inner">
+									<p>
+										Можно, но выделяем отдельную резервную группу и проверяем ввод, заземление и
+										номиналы защиты. Иначе резерв будет питать весь дом и быстро разряжать
+										аккумуляторы.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="svc-faq__item">
+							<h3 class="svc-faq__q">
+								<button
+									class="svc-faq__btn"
+									type="button"
+									id="svfq7b"
+									aria-expanded="false"
+									aria-controls="svfq7p"
+								>
+									<span>Убираете ли после монтажа?</span>
+									<span class="svc-faq__ico" aria-hidden="true">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2.4"
+											stroke-linecap="round"
+										>
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</span>
+								</button>
+							</h3>
+							<div class="svc-faq__panel" id="svfq7p" role="region" aria-labelledby="svfq7b">
+								<div class="svc-faq__inner">
+									<p>
+										Выносим мусор и убираем за собой. Восстановительная отделка после штробления в
+										электромонтаж не входит — считаем отдельно или передаём вашему отделочнику.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="svc-faq__item">
+							<h3 class="svc-faq__q">
+								<button
+									class="svc-faq__btn"
+									type="button"
+									id="svfq8b"
+									aria-expanded="false"
+									aria-controls="svfq8p"
+								>
+									<span>Куда выезжаете?</span>
+									<span class="svc-faq__ico" aria-hidden="true">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2.4"
+											stroke-linecap="round"
+										>
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</span>
+								</button>
+							</h3>
+							<div class="svc-faq__panel" id="svfq8p" role="region" aria-labelledby="svfq8b">
+								<div class="svc-faq__inner">
+									<p>
+										Донецк, Макеевка и пригород до 30 км от Донецка. Выезд на замер и расчёт —
+										бесплатно.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ============================== 9. ФИНАЛЬНЫЙ CTA ============================== -->
+			<section class="svc-sec svc-sec--last" id="zayavka" aria-labelledby="svcCtaT">
+				<div class="wrap">
+					<div class="svc-cta">
+						<div class="svc-cta__main">
+							<p class="svc-eyebrow">Следующий шаг</p>
+							<h2 class="svc-cta__t" id="svcCtaT">
+								Расскажите об объекте — приедем, замерим и посчитаем
+							</h2>
+							<p class="svc-cta__s">
+								Достаточно адреса, типа объекта и короткого описания задачи. Инженер перезвонит,
+								уточнит детали и предложит время выезда. Замер и расчёт — бесплатно, смету фиксируем
+								до начала работ.
+							</p>
+							<div class="svc-cta__acts">
+								<a class="svc-btn svc-btn--primary" href="tel:+79491203890" data-form="consult">
+									<svg
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<path d="M12 20h9" />
+										<path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z" />
+									</svg>
+									<span>Оставить заявку</span>
+								</a>
+								<a class="svc-btn svc-btn--ghost" href="tel:+79491203890">
+									<svg
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<path
+											d="M6.4 3.5h3.1l1.5 4-2 1.4a11.2 11.2 0 0 0 5.1 5.1l1.4-2 4 1.5v3.1a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.4 5.7a2 2 0 0 1 2-2.2z"
+										/>
+									</svg>
+									<span>Позвонить</span>
+								</a>
+							</div>
+						</div>
+
+						<aside class="svc-cta__side" aria-label="Контакты">
+							<div class="svc-cc">
+								<p class="svc-cc__l">Телефон инженера</p>
+								<a class="svc-cc__v mono" href="tel:+79491203890">+7 (949) 120-38-90</a>
+							</div>
+							<div class="svc-cc">
+								<p class="svc-cc__l">Проекты и сметы</p>
+								<a class="svc-cc__v svc-cc__v--sm" href="mailto:zakaz@wordmaster.ru">
+									zakaz@wordmaster.ru
+								</a>
+							</div>
+							<div class="svc-cc">
+								<p class="svc-cc__l">График и регион</p>
+								<p class="svc-cc__p">
+									Пн–Вс 9:00–21:00
+									<br />
+									Донецк, Макеевка и пригород до 30 км
+								</p>
+							</div>
+							<div class="svc-cc">
+								<p class="svc-cc__l">Офис и склад</p>
+								<p class="svc-cc__p">
+									Донецк, ул. Артёма, 128
+									<br />
+									Макеевка, ул. Московская, 44
+								</p>
+							</div>
+						</aside>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- ============================== МОДАЛКА: ВЫЗОВ ИНЖЕНЕРА ============================== -->
+		<div
+			class="wfm"
+			id="wmEngineerModal"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="engTitle"
+			aria-hidden="true"
+		>
+			<div class="wfm__panel">
+				<button class="wfm__x" type="button" data-wf-close aria-label="Закрыть форму">
+					<svg
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2.2"
+						stroke-linecap="round"
+						aria-hidden="true"
+					>
+						<path d="M6.5 6.5l11 11M17.5 6.5l-11 11" />
+					</svg>
+				</button>
+
+				<div id="engFormWrap">
+					<div class="wfm__head">
+						<span class="wfm__eyebrow">Наряд на выезд</span>
+						<h2 class="wfm__title" id="engTitle">Вызвать инженера</h2>
+						<p class="wfm__sub">
+							Приедем с анализатором сети, замерим напряжение под нагрузкой и посчитаем смету на
+							месте.
+						</p>
+					</div>
+
+					<div class="wfm__body">
+						<p class="wfm__meta">
+							<b>Выезд 0 ₽</b>
+							<i>·</i>
+							<span>Пн–Вс 9:00–21:00</span>
+							<i>·</i>
+							<span>Донецк — Макеевка</span>
+						</p>
+
+						<form id="engForm" novalidate>
+							<div class="wf" id="gEngName">
+								<label class="wf__l" for="engName">Как вас зовут</label>
+								<input
+									class="wf__in"
+									type="text"
+									id="engName"
+									autocomplete="given-name"
+									placeholder="Например, Александр"
+								/>
+								<span class="wf__err">Введите имя — хотя бы две буквы</span>
+							</div>
+							<div class="wf" id="gEngPhone">
+								<label class="wf__l" for="engPhone">Номер телефона</label>
+								<input
+									class="wf__in"
+									type="tel"
+									id="engPhone"
+									inputmode="tel"
+									placeholder="+7 (___) ___-__-__"
+								/>
+								<span class="wf__err">Введите корректный номер из 11 цифр</span>
+							</div>
+							<div class="wf">
+								<label class="wf__l" for="engNote">
+									Комментарий
+									<i>
+										<span id="engChars">0</span>
+										/ 600
+									</i>
+								</label>
+								<textarea
+									class="wf__in"
+									id="engNote"
+									maxlength="600"
+									placeholder="Адрес, тип объекта, что нужно сделать по электрике…"
+								></textarea>
+							</div>
+							<div class="wf" id="gEngOk">
+								<label class="wf-ok" for="engOk">
+									<input type="checkbox" id="engOk" />
+									<span class="wf-ok__box" aria-hidden="true"></span>
+									<span>Согласен на обработку персональных данных</span>
+								</label>
+								<span class="wf__err">Без согласия мы не можем принять заявку</span>
+							</div>
+							<button class="svc-btn svc-btn--primary svc-btn--full" type="submit" id="engSubmit">
+								<span id="engSubmitText">Вызвать инженера</span>
+								<span class="wf-spin" id="engSpin" aria-hidden="true"></span>
+							</button>
+							<p class="wf__privacy">
+								Перезвоним в течение 15 минут в рабочее время. Никаких рассылок.
+							</p>
+						</form>
+
+						<ol class="wfm__steps">
+							<li>
+								<b>1</b>
+								<span>
+									Перезвоним за 15 минут
+									<i>уточним адрес и что беспокоит</i>
+								</span>
+							</li>
+							<li>
+								<b>2</b>
+								<span>
+									Приедем с прибором
+									<i>замер сети и контура заземления — бесплатно</i>
+								</span>
+							</li>
+							<li>
+								<b>3</b>
+								<span>
+									Дадим смету
+									<i>цена фиксируется до начала работ</i>
+								</span>
+							</li>
+						</ol>
+					</div>
+				</div>
+
+				<div class="wfm__done" id="engDone" hidden>
+					<span class="wfm__done-i" aria-hidden="true">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2.4"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M20 6 9 17l-5-5" />
+						</svg>
+					</span>
+					<h2 class="wfm__done-t">Инженер вызван</h2>
+					<p class="wfm__done-s">Наряд сформирован. Перезвоним с номера +7 (949) 120-38-90.</p>
+					<dl class="wfm__done-grid">
+						<div>
+							<dt>Номер наряда</dt>
+							<dd id="engDoneNo">—</dd>
+						</div>
+						<div>
+							<dt>Позвоним до</dt>
+							<dd id="engDoneCall">—</dd>
+						</div>
+						<div>
+							<dt>Имя</dt>
+							<dd id="engDoneName">—</dd>
+						</div>
+						<div>
+							<dt>Телефон</dt>
+							<dd id="engDonePhone">—</dd>
+						</div>
+					</dl>
+					<div class="wfm__done-acts">
+						<a class="svc-btn svc-btn--primary svc-btn--full" href="tel:+79491203890">
+							Позвонить сейчас
+						</a>
+						<div class="wfm__done-sub">
+							<button class="wfm__mini" type="button" id="engCopy">Скопировать заявку</button>
+							<button class="wfm__mini" type="button" id="engClose">Готово</button>
+						</div>
+					</div>
+					<p class="wfm__hint">
+						Заявка сохранена в этом браузере. Чтобы она уходила инженеру автоматически, подключите
+						обработчик формы к серверу или CRM.
+					</p>
+				</div>
+			</div>
+		</div>
+
+		<!-- ============================== МОДАЛКА: КОНСУЛЬТАЦИЯ ============================== -->
+		<div
+			class="wfm"
+			id="wmConsultModal"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="conTitle"
+			aria-hidden="true"
+		>
+			<div class="wfm__panel wfm__panel--wide">
+				<button class="wfm__x" type="button" data-wf-close aria-label="Закрыть форму">
+					<svg
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2.2"
+						stroke-linecap="round"
+						aria-hidden="true"
+					>
+						<path d="M6.5 6.5l11 11M17.5 6.5l-11 11" />
+					</svg>
+				</button>
+
+				<div id="conFormWrap">
+					<div class="wfm__head">
+						<span class="wfm__eyebrow">Разбор задачи · 15 минут</span>
+						<h2 class="wfm__title" id="conTitle">Заявка на электромонтаж</h2>
+						<p class="wfm__sub">
+							Отметьте, что нужно сделать — инженер подготовится к разговору заранее и не будет
+							задавать общих вопросов.
+						</p>
+					</div>
+
+					<div class="wfm__grid">
+						<div class="wfm__body">
+							<form id="conForm" novalidate>
+								<div class="wf__row">
+									<div class="wf" id="gConName">
+										<label class="wf__l" for="conName">Как вас зовут</label>
+										<input
+											class="wf__in"
+											type="text"
+											id="conName"
+											autocomplete="given-name"
+											placeholder="Александр"
+										/>
+										<span class="wf__err">Хотя бы две буквы</span>
+									</div>
+									<div class="wf" id="gConPhone">
+										<label class="wf__l" for="conPhone">Номер телефона</label>
+										<input
+											class="wf__in"
+											type="tel"
+											id="conPhone"
+											inputmode="tel"
+											placeholder="+7 (___) ___-__-__"
+										/>
+										<span class="wf__err">11 цифр</span>
+									</div>
+								</div>
+
+								<div class="wf">
+									<span class="wf__l" id="conMethodLabel">Как удобнее связаться</span>
+									<div class="wf-seg" role="radiogroup" aria-labelledby="conMethodLabel">
+										<label>
+											<input type="radio" name="conMethod" value="tel" checked />
+											<span>Телефон</span>
+										</label>
+										<label>
+											<input type="radio" name="conMethod" value="tg" />
+											<span>Telegram</span>
+										</label>
+										<label>
+											<input type="radio" name="conMethod" value="wa" />
+											<span>WhatsApp</span>
+										</label>
+									</div>
+								</div>
+
+								<div class="wf" id="gConTopics">
+									<span class="wf__l" id="conTopicsLabel">
+										Что беспокоит
+										<i>можно несколько</i>
+									</span>
+									<div
+										class="wf-chips"
+										id="conTopics"
+										role="group"
+										aria-labelledby="conTopicsLabel"
+									></div>
+									<span class="wf__err">Отметьте хотя бы одну тему</span>
+								</div>
+
+								<div class="wf">
+									<span class="wf__l" id="conObjectLabel">Объект</span>
+									<div
+										class="wf-chips"
+										id="conObject"
+										role="radiogroup"
+										aria-labelledby="conObjectLabel"
+									></div>
+								</div>
+
+								<div class="wf">
+									<span class="wf__l" id="conTimeLabel">Когда связаться</span>
+									<div class="wf-seg" role="radiogroup" aria-labelledby="conTimeLabel">
+										<label>
+											<input type="radio" name="conTime" value="now" checked />
+											<span>Сейчас</span>
+										</label>
+										<label>
+											<input type="radio" name="conTime" value="am" />
+											<span>До 12:00</span>
+										</label>
+										<label>
+											<input type="radio" name="conTime" value="day" />
+											<span>12–17</span>
+										</label>
+										<label>
+											<input type="radio" name="conTime" value="eve" />
+											<span>17–21</span>
+										</label>
+									</div>
+									<p class="wf__hint" id="conHint">
+										<svg
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="2"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+											aria-hidden="true"
+										>
+											<circle cx="12" cy="12" r="9" />
+											<path d="M12 7.5V12l3 1.8" />
+										</svg>
+										<span>Позвоним в течение 15 минут · консультация бесплатна</span>
+									</p>
+								</div>
+
+								<div class="wf">
+									<label class="wf__l" for="conNote">
+										Комментарий
+										<i>
+											<span id="conChars">0</span>
+											/ 600
+										</i>
+									</label>
+									<textarea
+										class="wf__in"
+										id="conNote"
+										maxlength="600"
+										placeholder="Дом на Артёма, алюминий в стенах, хочу выделить резерв на котёл и свет…"
+									></textarea>
+								</div>
+
+								<div class="wf" id="gConOk">
+									<label class="wf-ok" for="conOk">
+										<input type="checkbox" id="conOk" />
+										<span class="wf-ok__box" aria-hidden="true"></span>
+										<span>Согласен на обработку персональных данных</span>
+									</label>
+									<span class="wf__err">Без согласия мы не можем принять заявку</span>
+								</div>
+
+								<button class="svc-btn svc-btn--primary svc-btn--full" type="submit" id="conSubmit">
+									<span id="conSubmitText">Получить консультацию</span>
+									<span class="wf-spin" id="conSpin" aria-hidden="true"></span>
+								</button>
+								<p class="wf__privacy">Ни к чему не обязывает · никаких рассылок</p>
+							</form>
+						</div>
+
+						<aside class="wfm__side">
+							<p class="wfm__side-t">Что разберём за 15 минут</p>
+							<ul class="wfm__list">
+								<li>
+									<svg
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2.4"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<path d="M20 6 9 17l-5-5" />
+									</svg>
+									<span>Что можно оставить, а что придётся менять</span>
+								</li>
+								<li>
+									<svg
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2.4"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<path d="M20 6 9 17l-5-5" />
+									</svg>
+									<span>Сколько групп и какая защита нужна</span>
+								</li>
+								<li>
+									<svg
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2.4"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<path d="M20 6 9 17l-5-5" />
+									</svg>
+									<span>Нужно ли заземление и УЗИП на вашем вводе</span>
+								</li>
+								<li>
+									<svg
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2.4"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<path d="M20 6 9 17l-5-5" />
+									</svg>
+									<span>Что можно сделать поэтапно</span>
+								</li>
+							</ul>
+							<div class="wfm__alt">
+								<p class="wfm__side-t">Или свяжитесь сразу</p>
+								<a class="wfm__tel" href="tel:+79491203890">+7 (949) 120-38-90</a>
+								<div class="wfm__msg">
+									<a href="https://t.me/wordmaster_dn" target="_blank" rel="noopener noreferrer">
+										Telegram
+									</a>
+									<a href="https://wa.me/79491203890" target="_blank" rel="noopener noreferrer">
+										WhatsApp
+									</a>
+								</div>
+								<p class="wfm__side-note">
+									Пн–Вс 9:00–21:00 · Донецк и Макеевка. Выезд инженера и замер — бесплатно.
+								</p>
+							</div>
+						</aside>
+					</div>
+				</div>
+
+				<div class="wfm__done" id="conDone" hidden>
+					<span class="wfm__done-i" aria-hidden="true">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2.4"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M20 6 9 17l-5-5" />
+						</svg>
+					</span>
+					<h2 class="wfm__done-t">Заявка на консультацию принята</h2>
+					<p class="wfm__done-s">Инженер посмотрит отмеченные темы и подготовится к разговору.</p>
+					<dl class="wfm__done-grid">
+						<div>
+							<dt>Номер</dt>
+							<dd id="conDoneNo">—</dd>
+						</div>
+						<div>
+							<dt>Имя</dt>
+							<dd id="conDoneName">—</dd>
+						</div>
+						<div>
+							<dt>Телефон</dt>
+							<dd id="conDonePhone">—</dd>
+						</div>
+						<div>
+							<dt>Связь</dt>
+							<dd id="conDoneWay">—</dd>
+						</div>
+						<div class="wide">
+							<dt>Темы и объект</dt>
+							<dd id="conDoneSummary">—</dd>
+						</div>
+					</dl>
+					<div class="wfm__done-acts">
+						<a class="svc-btn svc-btn--primary svc-btn--full" href="tel:+79491203890">
+							Позвонить сейчас
+						</a>
+						<div class="wfm__done-sub">
+							<button class="wfm__mini" type="button" id="conCopy">Скопировать заявку</button>
+							<button class="wfm__mini" type="button" id="conClose">Готово</button>
+						</div>
+					</div>
+					<p class="wfm__hint">
+						Заявка сохранена в этом браузере. Чтобы она уходила инженеру автоматически, подключите
+						обработчик формы к серверу или CRM.
+					</p>
+				</div>
+			</div>
+		</div>
+
+		<footer class="foot" id="kontakty">
+			<div class="foot__bus" aria-hidden="true"></div>
+
+			<div class="wrap foot__grid">
+				<!-- Бренд -->
+				<div class="foot-col foot-col--brand">
+					<a class="ft-brand" href="#top" aria-label="WordMaster — в начало страницы">
+						<span class="ft-brand__mark" aria-hidden="true">
+							<svg viewBox="0 0 44 44">
+								<rect class="ftbm__plate" x="2.5" y="2.5" width="39" height="39" rx="11" />
+								<path class="ftbm__bolt" d="M25.4 8 13 25.4h6.6L18.2 37l13.2-18.6h-7.2z" />
+								<circle class="ftbm__l" cx="12" cy="37.5" r="1.7" />
+								<circle class="ftbm__n" cx="17" cy="37.5" r="1.7" />
+								<circle class="ftbm__pe" cx="22" cy="37.5" r="1.7" />
+							</svg>
+						</span>
+						<span class="ft-brand__txt">
+							<span class="ft-brand__name">
+								Word
+								<em>Master</em>
+							</span>
+							<span class="ft-brand__desc">Электросети и электромонтажные работы</span>
+						</span>
+					</a>
+
+					<p class="foot-about">
+						Инженерный подряд полного цикла: замер и аудит сети, проект, сборка
+						вводно-распределительных щитов, монтаж систем резервного и автономного электроснабжения,
+						пусконаладка и сервис.
+					</p>
+
+					<ul class="ft-trust">
+						<li>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.9"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="M12 21s7-3.4 7-9V5.6L12 3 5 5.6V12c0 5.6 7 9 7 9z" />
+								<path d="m9.2 12 2.2 2.2 4.4-4.4" />
+							</svg>
+							<span>Допуск СРО · IV группа до 1000 В</span>
+						</li>
+						<li>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.9"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="M6 3h8l4 4v14H6z" />
+								<path d="M14 3v4h4" />
+								<path d="M9 13h6M9 17h4" />
+							</svg>
+							<span>Смета фиксируется до начала работ</span>
+						</li>
+						<li>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.9"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<circle cx="12" cy="12" r="8.5" />
+								<path d="m8.6 12.2 2.4 2.4 4.4-4.8" />
+							</svg>
+							<span>Гарантия 3 года на электромонтаж</span>
+						</li>
+						<li>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.9"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="M3 12h4l3 7 4-14 3 7h4" />
+							</svg>
+							<span>Замер сети анализатором под нагрузкой</span>
+						</li>
+					</ul>
+
+					<div class="ft-msg">
+						<a
+							class="ft-msg__a ft-msg__a--tg"
+							href="https://t.me/wordmaster_dn"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path d="M21 4.5 3.4 11.2l5.5 2.1L21 4.5z" />
+								<path d="m8.9 13.3.9 5 3-3.6" />
+								<path d="M21 4.5 11.8 14.7" />
+							</svg>
+							<span>Telegram</span>
+						</a>
+						<a
+							class="ft-msg__a ft-msg__a--wa"
+							href="https://wa.me/79491203890"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							<svg
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.8"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								aria-hidden="true"
+							>
+								<path
+									d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 20.5 11.6z"
+								/>
+								<path
+									d="M9 9.4c0 3 2.6 5.6 5.6 5.6.6 0 1-.5 1-1l-1.6-.8-.9.9a5.6 5.6 0 0 1-2.6-2.6l.9-.9L10.6 9c-.6 0-1.6.1-1.6.4z"
+								/>
+							</svg>
+							<span>WhatsApp</span>
+						</a>
+					</div>
+				</div>
+
+				<!-- Разделы -->
+				<nav class="foot-col" aria-labelledby="ftNavT">
+					<h3 class="foot-h" id="ftNavT">Разделы</h3>
+					<ul class="ft-links">
+						<li>
+							<a href="service.html">
+								<i aria-hidden="true"></i>
+								<span>Услуги</span>
+							</a>
+						</li>
+						<li>
+							<a href="catalog.html">
+								<i aria-hidden="true"></i>
+								<span>Каталог оборудования</span>
+							</a>
+						</li>
+						<li>
+							<a href="#kalkulyator">
+								<i aria-hidden="true"></i>
+								<span>Калькулятор мощности</span>
+							</a>
+						</li>
+						<li>
+							<a href="#etapy">
+								<i aria-hidden="true"></i>
+								<span>Этапы работ</span>
+							</a>
+						</li>
+						<li>
+							<a href="#otzyvy">
+								<i aria-hidden="true"></i>
+								<span>Отзывы</span>
+							</a>
+						</li>
+						<li>
+							<a href="#kontakty">
+								<i aria-hidden="true"></i>
+								<span>Контакты</span>
+							</a>
+						</li>
+					</ul>
+				</nav>
+
+				<!-- Оборудование -->
+				<nav class="foot-col" aria-labelledby="ftCatT">
+					<h3 class="foot-h" id="ftCatT">Оборудование</h3>
+					<ul class="ft-links ft-links--cat">
+						<li>
+							<a href="catalog.html?cat=stab">
+								<i aria-hidden="true"></i>
+								<span>Стабилизаторы напряжения</span>
+							</a>
+						</li>
+						<li>
+							<a href="catalog.html?cat=inv-hybrid">
+								<i aria-hidden="true"></i>
+								<span>Гибридные инверторы</span>
+							</a>
+						</li>
+						<li>
+							<a href="catalog.html?cat=inv-offgrid">
+								<i aria-hidden="true"></i>
+								<span>Автономные инверторы</span>
+							</a>
+						</li>
+						<li>
+							<a href="catalog.html?cat=batt-lfp">
+								<i aria-hidden="true"></i>
+								<span>Аккумуляторы LiFePO₄</span>
+							</a>
+						</li>
+						<li>
+							<a href="catalog.html?cat=kit">
+								<i aria-hidden="true"></i>
+								<span>Комплекты резервного питания</span>
+							</a>
+						</li>
+						<li>
+							<a href="catalog.html?cat=part">
+								<i aria-hidden="true"></i>
+								<span>Щиты, УЗИП и байпас</span>
+							</a>
+						</li>
+					</ul>
+				</nav>
+
+				<!-- Контакты -->
+				<div class="foot-col foot-col--contacts">
+					<h3 class="foot-h" id="ftConT">Контакты</h3>
+
+					<div class="ft-plate" aria-labelledby="ftConT">
+						<span class="ft-plate__rivets" aria-hidden="true">
+							<i></i>
+							<i></i>
+							<i></i>
+							<i></i>
+						</span>
+
+						<div class="ft-plate__row">
+							<p class="ft-plate__l">Телефон инженера</p>
+							<div class="ft-plate__line">
+								<a class="ft-plate__v ft-plate__v--big mono" href="tel:+79491203890">
+									+7 (949) 120-38-90
+								</a>
+								<button
+									class="ft-copy"
+									type="button"
+									data-ft-copy="+79491203890"
+									data-ft-label="Номер"
+									aria-label="Скопировать номер телефона"
+									data-done="0"
+								>
+									<svg
+										class="ft-copy__i"
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="1.8"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<rect x="9" y="9" width="11" height="11" rx="2.6" />
+										<path d="M15 5.6H6.6A2.6 2.6 0 0 0 4 8.2v8.4" />
+									</svg>
+									<svg
+										class="ft-copy__ok"
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2.3"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<path d="m5 12.6 4.6 4.6L19 7.4" />
+									</svg>
+								</button>
+							</div>
+						</div>
+
+						<div class="ft-plate__row">
+							<p class="ft-plate__l">Проектный отдел</p>
+							<div class="ft-plate__line">
+								<a class="ft-plate__v ft-plate__v--sm" href="mailto:zakaz@wordmaster.ru">
+									zakaz@wordmaster.ru
+								</a>
+								<button
+									class="ft-copy"
+									type="button"
+									data-ft-copy="zakaz@wordmaster.ru"
+									data-ft-label="Почта"
+									aria-label="Скопировать адрес почты"
+									data-done="0"
+								>
+									<svg
+										class="ft-copy__i"
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="1.8"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<rect x="9" y="9" width="11" height="11" rx="2.6" />
+										<path d="M15 5.6H6.6A2.6 2.6 0 0 0 4 8.2v8.4" />
+									</svg>
+									<svg
+										class="ft-copy__ok"
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="2.3"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										aria-hidden="true"
+									>
+										<path d="m5 12.6 4.6 4.6L19 7.4" />
+									</svg>
+								</button>
+							</div>
+						</div>
+
+						<dl class="ft-plate__addr">
+							<div>
+								<dt>Инженерный офис</dt>
+								<dd>Донецк, ул. Артёма, 128</dd>
+							</div>
+							<div>
+								<dt>Склад и сборка щитов</dt>
+								<dd>Макеевка, ул. Московская, 44</dd>
+							</div>
+						</dl>
+
+						<div class="ft-plate__hours">
+							<p class="ft-plate__l">Приём заявок</p>
+							<p class="ft-plate__schedule mono">Пн–Вс 9:00–21:00</p>
+							<p class="ft-status" id="ftStatus" data-state="open">
+								<i class="ft-status__dot" aria-hidden="true"></i>
+								<span id="ftStatusText">Сейчас открыто</span>
+								<b class="mono" id="ftClock">—</b>
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Нижняя полоса -->
+			<div class="foot__bot">
+				<div class="wrap foot__bot-in">
+					<div class="foot__copy">
+						<p>
+							©
+							<span id="ftYear">2026</span>
+							WordMaster · электросети и электромонтажные работы
+						</p>
+						<p class="foot__req mono">Донецк · Макеевка · приём заявок Пн–Вс 9:00–21:00</p>
+					</div>
+
+					<button class="ft-top" id="ftTop" type="button">
+						<span>Наверх</span>
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2.1"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							aria-hidden="true"
+						>
+							<path d="M12 19V5" />
+							<path d="m6 11 6-6 6 6" />
+						</svg>
+					</button>
+				</div>
+			</div>
+
+			<span class="ft-sr" id="ftLive" aria-live="polite"></span>
+		</footer>
+	</body>
+</html>
